@@ -1,0 +1,23 @@
+# Requirements untuk Aplikasi CRUD dengan Enkripsi XOR
+# ======================================================
+# File ini berisi semua library Python yang diperlukan untuk menjalankan aplikasi
+# Dibuat: 2025
+
+# MySQL Connector - untuk koneksi ke database MySQL
+# Versi 8.x kompatibel dengan MySQL 5.7+ dan MySQL 8.x
+mysql-connector-python==8.2.0
+
+# Tabulate - untuk menampilkan data dalam bentuk tabel yang rapi di CLI
+# Mendukung berbagai format tabel (grid, pretty, html, dll)
+tabulate==0.9.0
+
+# ======================================================
+# Cara instalasi:
+# 1. Pastikan Python 3.7+ sudah terinstall
+# 2. Buka terminal/command prompt
+# 3. Jalankan: pip install -r requirements.txt
+# 
+# atau install satu per satu:
+# pip install mysql-connector-python==8.2.0
+# pip install tabulate==0.9.0
+# ======================================================
